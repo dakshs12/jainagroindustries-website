@@ -142,7 +142,7 @@
                     
                     <div class="director-card group bg-white rounded-2xl p-5 md:p-8 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(212,175,55,0.1)] transition-all duration-500 flex flex-col items-center text-center border border-gray-100 hover:border-[#D4AF37]/30 transform hover:-translate-y-2GS">
                         <div class="relative w-24 h-24 md:w-32 md:h-32 mb-4 md:mb-6 rounded-full overflow-hidden border-4 border-[#FCF8F2] group-hover:border-[#D4AF37] transition-colors duration-500">
-                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=300&auto=format&fit=crop" alt="Rajkumar Bilala" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/rajkumar.jpg') }}" alt="Rajkumar Bilala" class="w-full h-full object-cover">
                         </div>
                         <h3 class="font-serif text-base md:text-xl font-bold text-[#1A2F24] mb-1.5 md:mb-2 group-hover:text-[#D4AF37] transition-colors uppercase leading-snug">Rajkumar Bilala</h3>
                         <p class="font-sans text-[9px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.15em] leading-tight">Founder & Chairman</p>
@@ -158,7 +158,7 @@
 
                     <div class="director-card group bg-white rounded-2xl p-5 md:p-8 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(212,175,55,0.1)] transition-all duration-500 flex flex-col items-center text-center border border-gray-100 hover:border-[#D4AF37]/30 transform hover:-translate-y-2GS">
                         <div class="relative w-24 h-24 md:w-32 md:h-32 mb-4 md:mb-6 rounded-full overflow-hidden border-4 border-[#FCF8F2] group-hover:border-[#D4AF37] transition-colors duration-500">
-                            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=300&auto=format&fit=crop" alt="Sharad Bilala" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/sharad.png') }}" alt="Sharad Bilala" class="w-full h-full object-cover">
                         </div>
                         <h3 class="font-serif text-base md:text-xl font-bold text-[#1A2F24] mb-1.5 md:mb-2 group-hover:text-[#D4AF37] transition-colors uppercase leading-snug">Sharad Bilala</h3>
                         <p class="font-sans text-[9px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.15em] leading-tight">Managing Director</p>
@@ -166,7 +166,7 @@
 
                     <div class="director-card group bg-white rounded-2xl p-5 md:p-8 shadow-[0_10px_40px_rgba(0,0,0,0.03)] hover:shadow-[0_20px_50px_rgba(212,175,55,0.1)] transition-all duration-500 flex flex-col items-center text-center border border-gray-100 hover:border-[#D4AF37]/30 transform hover:-translate-y-2GS">
                         <div class="relative w-24 h-24 md:w-32 md:h-32 mb-4 md:mb-6 rounded-full overflow-hidden border-4 border-[#FCF8F2] group-hover:border-[#D4AF37] transition-colors duration-500">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300&auto=format&fit=crop" alt="Divyansh Bilala" class="w-full h-full object-cover">
+                            <img src="{{ asset('images/divyansh.png') }}" alt="Divyansh Bilala" class="w-full h-full object-cover">
                         </div>
                         <h3 class="font-serif text-base md:text-xl font-bold text-[#1A2F24] mb-1.5 md:mb-2 group-hover:text-[#D4AF37] transition-colors uppercase leading-snug">Divyansh Bilala</h3>
                         <p class="font-sans text-[9px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.15em] leading-tight">Additional Director</p>
