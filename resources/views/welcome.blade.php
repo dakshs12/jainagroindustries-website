@@ -349,34 +349,58 @@
                     ];
                 @endphp
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-                    @foreach($flagshipProducts as $product)
-                        <a href="/products"
-                           class="group flex flex-col bg-[#F7F1E5] rounded-2xl overflow-hidden border border-[#E6DCC8] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14281D]">
-                            <div class="aspect-[4/3] w-full overflow-hidden bg-[#EDE5D6]">
-                                <img src="{{ asset($product['img']) }}"
-                                     alt="{{ $product['alt'] }}"
-                                     loading="lazy"
-                                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 block">
-                            </div>
+                <!-- Mobile: 2 products horizontal scroll | Desktop: 3-column grid -->
+                <div class="relative -mx-4 sm:-mx-6 md:mx-0">
+                    <div id="products-scroller"
+                         class="flex md:grid md:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none motion-safe:scroll-smooth pb-3 pt-1 md:py-0 no-scrollbar px-4 sm:px-6 md:px-0 items-stretch"
+                         tabindex="0"
+                         role="region"
+                         aria-label="Featured agricultural commodities"
+                         style="touch-action: manipulation; overscroll-behavior-x: contain;">
+                        @foreach($flagshipProducts as $product)
+                            <a href="/products"
+                               class="product-showcase-card group {{ $loop->index === 2 ? 'hidden md:flex' : 'flex' }} flex-col bg-[#F7F1E5] rounded-2xl overflow-hidden border border-[#E6DCC8] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14281D] w-[78vw] max-w-[300px] sm:w-[320px] md:w-auto flex-none md:flex-initial snap-start md:snap-align-none scroll-ml-4 sm:scroll-ml-6">
+                                <div class="aspect-[4/3] w-full overflow-hidden bg-[#EDE5D6]">
+                                    <img src="{{ asset($product['img']) }}"
+                                         alt="{{ $product['alt'] }}"
+                                         loading="lazy"
+                                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 block">
+                                </div>
 
-                            <div class="p-6 flex flex-col flex-grow">
-                                <h3 class="font-serif text-xl sm:text-2xl font-bold text-[#14281D] mb-2 group-hover:text-[#826527] transition-colors leading-snug">
-                                    {{ $product['name'] }}
-                                </h3>
-                                <p class="font-sans text-sm text-[#14281D]/75 leading-relaxed mb-5 flex-grow">
-                                    {{ $product['tagline'] }}
-                                </p>
-                                <span class="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-[#826527] group-hover:text-[#14281D] transition-colors mt-auto">
-                                    <span>View Details</span>
-                                    <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
-                                </span>
-                            </div>
-                        </a>
-                    @endforeach
+                                <div class="p-6 flex flex-col flex-grow">
+                                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-[#14281D] mb-2 group-hover:text-[#826527] transition-colors leading-snug">
+                                        {{ $product['name'] }}
+                                    </h3>
+                                    <p class="font-sans text-sm text-[#14281D]/75 leading-relaxed mb-5 flex-grow">
+                                        {{ $product['tagline'] }}
+                                    </p>
+                                    <span class="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-[#826527] group-hover:text-[#14281D] transition-colors mt-auto">
+                                        <span>View Details</span>
+                                        <span aria-hidden="true" class="transition-transform duration-300 group-hover:translate-x-1">&rarr;</span>
+                                    </span>
+                                </div>
+                            </a>
+                        @endforeach
+
+                        <!-- Right edge spacer for clean mobile scroll ending -->
+                        <div class="w-2 flex-shrink-0 md:hidden" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- Subtle right-edge fade affordance on mobile -->
+                    <div id="products-fade-hint" class="pointer-events-none absolute right-0 top-0 bottom-3 w-10 bg-gradient-to-l from-white via-white/70 to-transparent md:hidden transition-opacity duration-300 z-10"></div>
                 </div>
 
-                <div class="mt-8 text-center md:hidden">
+                <!-- Mobile Navigation Dots (2 Products) -->
+                <div id="products-dots" class="flex md:hidden items-center justify-center gap-1.5 mt-2" aria-label="Featured products navigation">
+                    <button type="button" data-index="0" class="product-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14281D] rounded-full" aria-label="Product 1 of 2" aria-current="true">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-6 bg-[#826527]"></span>
+                    </button>
+                    <button type="button" data-index="1" class="product-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14281D] rounded-full" aria-label="Product 2 of 2">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#14281D]/20"></span>
+                    </button>
+                </div>
+
+                <div class="mt-6 text-center md:hidden">
                     <a href="/products"
                        class="inline-flex items-center justify-center gap-2 bg-[#D8B86A] hover:bg-[#C9A34E] text-[#12261C] font-sans font-semibold text-sm px-7 py-3 rounded-full shadow-sm transition-all duration-300 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14281D] group">
                         <span>Explore All Products</span>
@@ -422,37 +446,66 @@
                     ];
                 @endphp
 
-                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-5 relative">
-                    @foreach($compactSteps as $step)
-                        <a href="/products#our-process"
-                           class="group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8B86A] rounded-xl">
-                            <div class="flex items-center gap-2 mb-2.5 min-h-[28px]">
-                                <span class="w-6 h-6 rounded-full bg-[#D8B86A] text-[#12261C] text-[11px] font-sans font-bold flex items-center justify-center shrink-0 shadow-sm">
-                                    {{ $step['num'] }}
-                                </span>
-                                <span class="text-[11px] font-sans font-semibold uppercase tracking-wider text-[#F7F1E5]/95 group-hover:text-[#D8B86A] transition-colors leading-tight">
-                                    {{ $step['title'] }}
-                                </span>
-                            </div>
-
-                            <div class="relative mt-auto">
-                                <div class="aspect-[4/3] w-full rounded-xl overflow-hidden border border-white/15 bg-[#0D1E15] shadow-md group-hover:border-[#D8B86A]/60 transition-colors duration-300">
-                                    <img src="{{ asset($step['img']) }}"
-                                         alt="{{ $step['title'] }}"
-                                         loading="lazy"
-                                         class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 block">
+                <!-- Mobile: horizontal scroll strip | Desktop: 3/6-col grid -->
+                <div class="relative -mx-4 sm:-mx-6 md:mx-0">
+                    <div id="process-scroller"
+                         class="flex md:grid md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-5 overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none motion-safe:scroll-smooth pb-3 pt-1 md:py-0 no-scrollbar px-4 sm:px-6 md:px-0 relative"
+                         tabindex="0"
+                         role="region"
+                         aria-label="Our processing stages"
+                         style="touch-action: manipulation; overscroll-behavior-x: contain;">
+                        @foreach($compactSteps as $step)
+                            <a href="/products#our-process"
+                               class="process-step-card group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D8B86A] rounded-xl w-[66vw] max-w-[235px] sm:w-[220px] md:w-auto flex-none md:flex-initial snap-start md:snap-align-none scroll-ml-4 sm:scroll-ml-6">
+                                <div class="flex items-center gap-2 mb-2.5 min-h-[28px]">
+                                    <span class="w-6 h-6 rounded-full bg-[#D8B86A] text-[#12261C] text-[11px] font-sans font-bold flex items-center justify-center shrink-0 shadow-sm">
+                                        {{ $step['num'] }}
+                                    </span>
+                                    <span class="text-[11px] font-sans font-semibold uppercase tracking-wider text-[#F7F1E5]/95 group-hover:text-[#D8B86A] transition-colors leading-tight">
+                                        {{ $step['title'] }}
+                                    </span>
                                 </div>
 
-                                @if(!$loop->last)
-                                    <span aria-hidden="true" class="hidden lg:flex items-center justify-center absolute -right-[17px] top-1/2 -translate-y-1/2 text-[#D8B86A]/85 pointer-events-none z-20">
-                                        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
-                                        </svg>
-                                    </span>
-                                @endif
-                            </div>
-                        </a>
-                    @endforeach
+                                <div class="relative mt-auto">
+                                    <div class="aspect-[4/3] w-full rounded-xl overflow-hidden border border-white/15 bg-[#0D1E15] shadow-md group-hover:border-[#D8B86A]/60 transition-colors duration-300">
+                                        <img src="{{ asset($step['img']) }}"
+                                             alt="{{ $step['title'] }}"
+                                             loading="lazy"
+                                             class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 block">
+                                    </div>
+
+                                    @if(!$loop->last)
+                                        <span aria-hidden="true" class="flex md:hidden lg:flex items-center justify-center absolute -right-[14px] lg:-right-[17px] top-1/2 -translate-y-1/2 text-[#D8B86A]/85 pointer-events-none z-20">
+                                            <svg class="w-3 h-3 lg:w-3.5 lg:h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                                            </svg>
+                                        </span>
+                                    @endif
+                                </div>
+                            </a>
+                        @endforeach
+
+                        <!-- Right edge spacer for clean mobile scroll ending -->
+                        <div class="w-2 flex-shrink-0 md:hidden" aria-hidden="true"></div>
+                    </div>
+
+                    <!-- Subtle right-edge fade affordance on mobile -->
+                    <div id="process-fade-hint" class="pointer-events-none absolute right-0 top-0 bottom-3 w-10 bg-gradient-to-l from-[#13291E] via-[#13291E]/70 to-transparent md:hidden transition-opacity duration-300 z-10"></div>
+                </div>
+
+                <!-- Mobile Navigation Dots & Swipe Affordance (6 Steps) -->
+                <div class="flex md:hidden flex-col items-center gap-2.5 mt-3">
+                    <div id="process-dots" class="flex items-center justify-center gap-1.5" aria-label="Process steps navigation">
+                        @foreach($compactSteps as $step)
+                            <button type="button" data-index="{{ $loop->index }}" class="process-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Step {{ $loop->iteration }} of {{ count($compactSteps) }}" @if($loop->first) aria-current="true" @endif>
+                                <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 {{ $loop->first ? 'w-6 bg-[#D8B86A]' : 'w-2 bg-white/25' }}"></span>
+                            </button>
+                        @endforeach
+                    </div>
+                    <p class="text-[11px] font-sans text-[#F7F1E5]/70 tracking-wide inline-flex items-center gap-1.5">
+                        <span>Swipe horizontally through all 6 stages</span>
+                        <span aria-hidden="true" class="text-[#D8B86A]">&rarr;</span>
+                    </p>
                 </div>
 
             </div>
@@ -557,26 +610,37 @@
                     );
                 }
 
-                // Mobile Horizontal Motion Nudge to communicate scrollability
-                const scroller = document.getElementById('features-scroller');
-                if (scroller) {
+                // Reusable Mobile Carousel Helper (Dots, Fade Affordance, Subtle Nudge)
+                function setupMobileCarousel({
+                    scrollerId,
+                    triggerSelector,
+                    cardSelector,
+                    dotSelector,
+                    fadeHintId,
+                    activeDotClass,
+                    inactiveDotClass,
+                    nudgeDistance = -40,
+                    inlineAlign = 'start',
+                }) {
+                    const scroller = document.getElementById(scrollerId);
+                    if (!scroller) return;
+
                     if (!prefersReducedMotion) {
                         ScrollTrigger.create({
-                            trigger: '#key-features-section',
-                            start: "top 75%",
+                            trigger: triggerSelector || scroller,
+                            start: "top 80%",
                             once: true,
                             onEnter: () => {
-                                // Subtle glance/nudge left by 50px, showing card 2, then elastically settling back
-                                gsap.timeline({ delay: 0.35 })
-                                    .to('.feature-card', {
-                                        x: -50,
-                                        duration: 0.5,
+                                gsap.timeline({ delay: 0.3 })
+                                    .to(`${scroller.id ? '#' + scroller.id + ' ' : ''}${cardSelector}`, {
+                                        x: nudgeDistance,
+                                        duration: 0.45,
                                         ease: "power2.out",
                                         stagger: 0.02
                                     })
-                                    .to('.feature-card', {
+                                    .to(`${scroller.id ? '#' + scroller.id + ' ' : ''}${cardSelector}`, {
                                         x: 0,
-                                        duration: 0.65,
+                                        duration: 0.6,
                                         ease: "elastic.out(1, 0.55)",
                                         stagger: 0.02
                                     });
@@ -584,56 +648,99 @@
                         });
                     }
 
-                    // Mobile Carousel Dots & Scroll Affordance Sync
-                    const dots = document.querySelectorAll('.feature-dot');
-                    const fadeHint = document.getElementById('features-fade-hint');
-                    const cards = scroller.querySelectorAll('.feature-card');
+                    const dots = document.querySelectorAll(dotSelector);
+                    const fadeHint = document.getElementById(fadeHintId);
+                    const cards = Array.from(scroller.querySelectorAll(cardSelector)).filter(
+                        (el) => el.offsetParent !== null
+                    );
 
                     let ticking = false;
                     scroller.addEventListener('scroll', () => {
-                        if (!ticking) {
-                            window.requestAnimationFrame(() => {
-                                const scrollLeft = scroller.scrollLeft;
-                                const cardWidth = cards[0]?.offsetWidth || 300;
-                                const gap = 16;
-                                const activeIndex = Math.min(
-                                    dots.length - 1, 
-                                    Math.max(0, Math.round(scrollLeft / (cardWidth + gap)))
-                                );
+                        if (ticking) return;
+                        ticking = true;
+                        window.requestAnimationFrame(() => {
+                            const scrollLeft = scroller.scrollLeft;
+                            const maxScroll = scroller.scrollWidth - scroller.clientWidth;
+                            const cardWidth = cards[0]?.offsetWidth || 260;
+                            const gap = 16;
 
-                                dots.forEach((dot, idx) => {
-                                    const pill = dot.querySelector('.dot-pill');
-                                    if (!pill) return;
-                                    if (idx === activeIndex) {
-                                        pill.className = 'dot-pill block h-1.5 rounded-full transition-all duration-300 w-6 bg-[#D4AF37]';
-                                        dot.setAttribute('aria-current', 'true');
-                                    } else {
-                                        pill.className = 'dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50';
-                                        dot.removeAttribute('aria-current');
-                                    }
-                                });
+                            let activeIndex = Math.min(
+                                dots.length - 1,
+                                Math.max(0, Math.round(scrollLeft / (cardWidth + gap)))
+                            );
+                            if (maxScroll > 0 && scrollLeft >= maxScroll - 12) {
+                                activeIndex = dots.length - 1;
+                            }
 
-                                if (fadeHint) {
-                                    const maxScroll = scroller.scrollWidth - scroller.clientWidth;
-                                    fadeHint.style.opacity = scrollLeft >= maxScroll - 20 ? '0' : '1';
+                            dots.forEach((dot, idx) => {
+                                const pill = dot.querySelector('.dot-pill');
+                                if (!pill) return;
+                                if (idx === activeIndex) {
+                                    pill.className = `dot-pill block h-1.5 rounded-full transition-all duration-300 ${activeDotClass}`;
+                                    dot.setAttribute('aria-current', 'true');
+                                } else {
+                                    pill.className = `dot-pill block h-1.5 rounded-full transition-all duration-300 ${inactiveDotClass}`;
+                                    dot.removeAttribute('aria-current');
                                 }
-
-                                ticking = false;
                             });
-                            ticking = true;
-                        }
+
+                            if (fadeHint) {
+                                fadeHint.style.opacity = scrollLeft >= maxScroll - 20 ? '0' : '1';
+                            }
+
+                            ticking = false;
+                        });
                     }, { passive: true });
 
-                    // Tap dots to navigate directly to slide
                     dots.forEach((dot) => {
                         dot.addEventListener('click', () => {
                             const idx = parseInt(dot.getAttribute('data-index'), 10);
                             if (cards[idx]) {
-                                cards[idx].scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+                                cards[idx].scrollIntoView({
+                                    behavior: prefersReducedMotion ? 'auto' : 'smooth',
+                                    inline: inlineAlign,
+                                    block: 'nearest'
+                                });
                             }
                         });
                     });
                 }
+
+                setupMobileCarousel({
+                    scrollerId: 'features-scroller',
+                    triggerSelector: '#key-features-section',
+                    cardSelector: '.feature-card',
+                    dotSelector: '.feature-dot',
+                    fadeHintId: 'features-fade-hint',
+                    activeDotClass: 'w-6 bg-[#D4AF37]',
+                    inactiveDotClass: 'w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50',
+                    nudgeDistance: -50,
+                    inlineAlign: 'center',
+                });
+
+                setupMobileCarousel({
+                    scrollerId: 'products-scroller',
+                    triggerSelector: '#products-scroller',
+                    cardSelector: '.product-showcase-card',
+                    dotSelector: '.product-dot',
+                    fadeHintId: 'products-fade-hint',
+                    activeDotClass: 'w-6 bg-[#826527]',
+                    inactiveDotClass: 'w-2 bg-[#14281D]/20',
+                    nudgeDistance: -36,
+                    inlineAlign: 'start',
+                });
+
+                setupMobileCarousel({
+                    scrollerId: 'process-scroller',
+                    triggerSelector: '#process-scroller',
+                    cardSelector: '.process-step-card',
+                    dotSelector: '.process-dot',
+                    fadeHintId: 'process-fade-hint',
+                    activeDotClass: 'w-6 bg-[#D8B86A]',
+                    inactiveDotClass: 'w-2 bg-white/25',
+                    nudgeDistance: -40,
+                    inlineAlign: 'start',
+                });
             }
 
         });
