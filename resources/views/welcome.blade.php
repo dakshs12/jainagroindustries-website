@@ -9,12 +9,12 @@
                     <div class="swiper-wrapper">
                         
                         <div class="swiper-slide relative">
-                            <img src="{{ asset('images/slider1.png') }}"
+                            <img src="{{ asset('images/welcome_bg.png') }}"
                                  fetchpriority="high"
-                                 width="1408"
-                                 height="768"
+                                 width="1672"
+                                 height="941"
                                  class="absolute inset-0 w-full h-full object-cover object-center"
-                                 alt="Jain Agro Industries agricultural commodities">
+                                 alt="Jain Agro Industries campus and processing facility">
                             <div class="absolute inset-0 bg-gradient-to-r from-[#0A1912]/95 via-[#0A1912]/72 md:via-[#0A1912]/65 to-black/15"></div>
                             <div class="absolute inset-0 bg-gradient-to-t from-[#0A1912]/70 via-transparent to-[#0A1912]/25"></div>
                         </div>
@@ -92,7 +92,7 @@
 
                     <div class="lg:col-span-6 gs-reveal-delayed">
                         <div class="rounded-2xl overflow-hidden shadow-[0_20px_50px_rgba(18,38,28,0.14)] border border-[#D4AF37]/30 bg-white">
-                            <img src="{{ asset('images/founders.png') }}"
+                            <img src="{{ asset('images/founders.jpg') }}"
                                  alt="Founders and leadership of Jain Agro Industries"
                                  loading="lazy"
                                  width="1601"
@@ -146,26 +146,26 @@
 @endif
 
         {{-- SECTION 4: KEY FEATURES (Preserved Existing Glassmorphism Grid & Mobile Carousel) --}}
-        <section id="key-features-section" class="w-full py-12 md:py-24 bg-[#FCF8F2] relative overflow-hidden" aria-roledescription="carousel" aria-label="Key Features">
-            <!-- Ambient Glassmorphism Backdrops: Amber & Emerald Glow Orbs -->
-            <div class="absolute -top-32 -left-20 w-[28rem] h-[28rem] rounded-full bg-[#D4AF37]/20 blur-[100px] pointer-events-none"></div>
-            <div class="absolute top-1/3 -right-20 w-[32rem] h-[32rem] rounded-full bg-[#1A5C2A]/10 blur-[120px] pointer-events-none"></div>
-            <div class="absolute -bottom-28 left-1/4 w-[30rem] h-[30rem] rounded-full bg-[#D4AF37]/18 blur-[100px] pointer-events-none"></div>
-            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[25rem] rounded-full bg-[#F3E5AB]/30 blur-[140px] pointer-events-none"></div>
+        <section id="key-features-section" class="w-full py-12 md:py-24 bg-[#132B13] relative overflow-hidden" aria-roledescription="carousel" aria-label="Key Features">
+            <!-- Ambient Glassmorphism Backdrops: Subtle Gold & Deep Forest Glow Orbs -->
+            <div class="absolute -top-32 -left-20 w-[28rem] h-[28rem] rounded-full bg-[#D8B86A]/10 blur-[110px] pointer-events-none"></div>
+            <div class="absolute top-1/3 -right-20 w-[32rem] h-[32rem] rounded-full bg-[#245924]/30 blur-[120px] pointer-events-none"></div>
+            <div class="absolute -bottom-28 left-1/4 w-[30rem] h-[30rem] rounded-full bg-[#D8B86A]/10 blur-[110px] pointer-events-none"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40rem] h-[25rem] rounded-full bg-[#1E4A1E]/35 blur-[140px] pointer-events-none"></div>
 
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
                 <div class="text-center mb-6 md:mb-16">
-                    <h2 class="text-3xl md:text-5xl font-serif font-bold text-[#1A2F24]">
-                        Key <span class="text-[#D4AF37]">Features</span>
+                    <h2 class="text-3xl md:text-5xl font-serif font-bold text-white">
+                        Key <span class="text-[#D8B86A]">Features</span>
                     </h2>
 
                     <!-- Mobile Swipe Hint Badge with Motion -->
                     <div class="flex md:hidden items-center justify-center mt-3">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/70 backdrop-blur-md border border-[#D4AF37]/30 shadow-[0_2px_8px_rgba(212,175,55,0.08)] text-[11px] font-sans font-medium text-[#1A2F24]/80">
-                            <span class="w-1.5 h-1.5 rounded-full bg-[#D4AF37] animate-ping"></span>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-[#D8B86A]/40 shadow-[0_2px_10px_rgba(0,0,0,0.2)] text-[11px] font-sans font-medium text-[#F7F1E5]">
+                            <span class="w-1.5 h-1.5 rounded-full bg-[#D8B86A] animate-ping"></span>
                             <span>Swipe to explore features</span>
-                            <svg class="w-3.5 h-3.5 text-[#D4AF37] animate-pulse ml-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <svg class="w-3.5 h-3.5 text-[#D8B86A] animate-pulse ml-0.5" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
                             </svg>
                         </div>
@@ -182,87 +182,87 @@
                          style="touch-action: manipulation; overscroll-behavior-x: contain;">
                     
                         <!-- Tile 1 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="1 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
                             
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">Strategic Malwa–Nimar Procurement Network</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed">A dedicated procurement team and strategically located grading plants across key chickpea-producing belts, including Khargone, Dhamnod, Anjad, Sillod and Singhana.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">Strategic Malwa–Nimar Procurement Network</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed">A dedicated procurement team and strategically located grading plants across key chickpea-producing belts, including Khargone, Dhamnod, Anjad, Sillod and Singhana.</p>
                         </div>
 
                         <!-- Tile 2 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="2 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
 
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M6.75 21v-3.375c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21M3 3h12m-.75 4.5H21m-3.75 3.75h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008zm0 3h.008v.008h-.008v-.008z" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">Five Strategic Grading Plants</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed">Five grading facilities across distinct procurement locations, with a combined processing capacity of <strong class="text-[#1A2F24] font-semibold">700 MT per day</strong>, focused on size uniformity, consistency and premium-quality selection.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">Five Strategic Grading Plants</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed">Five grading facilities across distinct procurement locations, with a combined processing capacity of <strong class="text-[#14281D] font-semibold">700 MT per day</strong>, focused on size uniformity, consistency and premium-quality selection.</p>
                         </div>
 
                         <!-- Tile 3 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="3 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
 
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.894 20.567L16.5 21.75l-.394-1.183a2.25 2.25 0 00-1.423-1.423L13.5 18.75l1.183-.394a2.25 2.25 0 001.423-1.423l.394-1.183.394 1.183a2.25 2.25 0 001.423 1.423l1.183.394-1.183.394a2.25 2.25 0 00-1.423 1.423z" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">Advanced Optical Sortex Processing</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed">A 10-chute Sortex facility equipped with imported advanced technology and a processing capacity of <strong class="text-[#1A2F24] font-semibold">150 MT per day</strong>, delivering precision sorting and superior colour uniformity.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">Advanced Optical Sortex Processing</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed">A 10-chute Sortex facility equipped with imported advanced technology and a processing capacity of <strong class="text-[#14281D] font-semibold">150 MT per day</strong>, delivering precision sorting and superior colour uniformity.</p>
                         </div>
 
                         <!-- Tile 4 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="4 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
 
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205l3 1m1.5.5l-1.5-.5M6.75 7.364V3h-3v18m3-13.636l10.5-3.819" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 21v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21m0 0h4.5V3.545M12.75 21h7.5V10.75M2.25 21h1.5m18 0h-18M2.25 9l4.5-1.636M18.75 3l-1.5.545m0 6.205l3 1m1.5.5l-1.5-.5M6.75 7.364V3h-3v18m3-13.636l10.5-3.819" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">Integrated Storage Infrastructure</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed"><strong class="text-[#1A2F24] font-semibold">30,000 MT of in-house cold storage and 10,000 MT of warehousing capacity</strong>, supporting scientific storage, quality preservation and reliable year-round supply.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">Integrated Storage Infrastructure</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed"><strong class="text-[#14281D] font-semibold">30,000 MT of in-house cold storage and 10,000 MT of warehousing capacity</strong>, supporting scientific storage, quality preservation and reliable year-round supply.</p>
                         </div>
 
                         <!-- Tile 5 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="5 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
 
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.948c0-.621-.504-1.125-1.125-1.125H2.25C1.629 5.5 1.125 6.004 1.125 6.625v11c0 .621.504 1.125 1.125 1.125h1.5m10.5-11.25H3.375" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.948c0-.621-.504-1.125-1.125-1.125H2.25C1.629 5.5 1.125 6.004 1.125 6.625v11c0 .621.504 1.125 1.125 1.125h1.5m10.5-11.25H3.375" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">Operational Excellence & Dispatch Capability</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed">Streamlined operations and dedicated loading and unloading infrastructure, with a maximum dispatch capacity of <strong class="text-[#1A2F24] font-semibold">360 MT per day — equivalent to 15 containers</strong>.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">Operational Excellence & Dispatch Capability</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed">Streamlined operations and dedicated loading and unloading infrastructure, with a maximum dispatch capacity of <strong class="text-[#14281D] font-semibold">360 MT per day — equivalent to 15 containers</strong>.</p>
                         </div>
 
                         <!-- Tile 6 -->
-                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/70 backdrop-blur-xl border border-white/80 shadow-[0_8px_30px_rgb(0,0,0,0.04),inset_0_1px_1px_rgba(255,255,255,0.9)] flex flex-col items-center text-center group hover:bg-white/85 hover:border-[#D4AF37]/40 hover:shadow-[0_16px_40px_rgba(212,175,55,0.15),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
+                        <div class="feature-card relative overflow-hidden rounded-2xl p-6 md:p-8 bg-white/95 backdrop-blur-xl border border-white/80 shadow-[0_12px_32px_rgba(0,0,0,0.22),inset_0_1px_1px_rgba(255,255,255,0.95)] flex flex-col items-center text-center group hover:bg-white hover:border-[#D8B86A]/70 hover:shadow-[0_20px_44px_rgba(0,0,0,0.32),inset_0_1px_1px_rgba(255,255,255,1)] hover:-translate-y-1.5 transition-all duration-300 w-[82vw] max-w-[320px] sm:w-[340px] md:w-auto flex-none md:flex-initial snap-center md:snap-align-none"
                              role="group" 
                              aria-roledescription="slide" 
                              aria-label="6 of 6">
-                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/60 via-white/20 to-transparent pointer-events-none rounded-t-2xl"></div>
+                            <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-white/70 via-white/25 to-transparent pointer-events-none rounded-t-2xl"></div>
 
-                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mb-4 md:mb-6 text-[#D4AF37] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
-                                <svg class="w-6 h-6 md:w-8 md:h-8" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
+                            <div class="relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full bg-[#D4AF37]/15 flex items-center justify-center mb-4 md:mb-6 text-[#9C7618] group-hover:scale-110 group-hover:bg-[#D4AF37] group-hover:text-white transition-all duration-300">
+                                <svg class="w-6 h-6 md:w-8 md:h-8" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg>
                             </div>
-                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#1A2F24] mb-2 md:mb-3 leading-snug">International Quality Benchmarks</h3>
-                            <p class="relative z-10 text-xs sm:text-sm text-gray-600 font-sans leading-relaxed">Every container undergoes rigorous quality assessment against defined parameters, supported by testing through leading inspection and laboratory agencies such as <strong class="text-[#1A2F24] font-semibold">SGS and BBQ</strong>.</p>
+                            <h3 class="relative z-10 text-base sm:text-lg md:text-xl font-serif font-bold text-[#14281D] mb-2 md:mb-3 leading-snug">International Quality Benchmarks</h3>
+                            <p class="relative z-10 text-xs sm:text-sm text-[#14281D]/80 font-sans leading-relaxed">Every container undergoes rigorous quality assessment against defined parameters, supported by testing through leading inspection and laboratory agencies such as <strong class="text-[#14281D] font-semibold">SGS and BBQ</strong>.</p>
                         </div>
 
                         <!-- Right edge spacer for clean mobile snap ending -->
@@ -271,28 +271,28 @@
                     </div>
 
                     <!-- Right edge subtle fade affordance hint on mobile -->
-                    <div id="features-fade-hint" class="pointer-events-none absolute right-0 top-0 bottom-4 w-14 bg-gradient-to-l from-[#FCF8F2] to-transparent md:hidden transition-opacity duration-300 z-10"></div>
+                    <div id="features-fade-hint" class="pointer-events-none absolute -right-4 sm:-right-6 top-0 bottom-4 w-16 bg-gradient-to-l from-[#132B13] via-[#132B13]/80 to-transparent md:hidden transition-opacity duration-300 z-10"></div>
                 </div>
 
                 <!-- Mobile Navigation Dots -->
                 <div id="features-dots" class="flex md:hidden items-center justify-center gap-1.5 mt-2" aria-label="Feature navigation">
-                    <button type="button" data-index="0" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 1 of 6" aria-current="true">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-6 bg-[#D4AF37]"></span>
+                    <button type="button" data-index="0" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 1 of 6" aria-current="true">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-6 bg-[#D8B86A]"></span>
                     </button>
-                    <button type="button" data-index="1" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 2 of 6">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50"></span>
+                    <button type="button" data-index="1" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 2 of 6">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-white/30 group-hover:bg-[#D8B86A]/60"></span>
                     </button>
-                    <button type="button" data-index="2" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 3 of 6">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50"></span>
+                    <button type="button" data-index="2" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 3 of 6">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-white/30 group-hover:bg-[#D8B86A]/60"></span>
                     </button>
-                    <button type="button" data-index="3" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 4 of 6">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50"></span>
+                    <button type="button" data-index="3" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 4 of 6">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-white/30 group-hover:bg-[#D8B86A]/60"></span>
                     </button>
-                    <button type="button" data-index="4" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 5 of 6">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50"></span>
+                    <button type="button" data-index="4" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 5 of 6">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-white/30 group-hover:bg-[#D8B86A]/60"></span>
                     </button>
-                    <button type="button" data-index="5" class="feature-dot p-2 -m-2 group focus:outline-none" aria-label="Feature 6 of 6">
-                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50"></span>
+                    <button type="button" data-index="5" class="feature-dot p-2 -m-2 group focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#D8B86A] rounded-full" aria-label="Feature 6 of 6">
+                        <span class="dot-pill block h-1.5 rounded-full transition-all duration-300 w-2 bg-white/30 group-hover:bg-[#D8B86A]/60"></span>
                     </button>
                 </div>
 
@@ -712,8 +712,8 @@
                     cardSelector: '.feature-card',
                     dotSelector: '.feature-dot',
                     fadeHintId: 'features-fade-hint',
-                    activeDotClass: 'w-6 bg-[#D4AF37]',
-                    inactiveDotClass: 'w-2 bg-[#1A2F24]/20 group-hover:bg-[#D4AF37]/50',
+                    activeDotClass: 'w-6 bg-[#D8B86A]',
+                    inactiveDotClass: 'w-2 bg-white/30 group-hover:bg-[#D8B86A]/60',
                     nudgeDistance: -50,
                     inlineAlign: 'center',
                 });
